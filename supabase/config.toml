@@ -1,0 +1,2 @@
+[functions.spendtrack-email-change]
+verify_jwt = false
